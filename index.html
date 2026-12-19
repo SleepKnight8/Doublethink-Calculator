@@ -1,1 +1,143 @@
 
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/SleepKnight8/SleepKnight8_Themes/themes.css">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <title>Doublethink Calculator</title>
+
+</head>
+
+<body class="sk-yellow">
+
+    <div class="theme-switch">
+
+        <button
+            id="yellowMode"
+            onclick="setTheme('yellow')">
+            🟡
+        </button>
+
+        <button
+            id="purpleMode"
+            onclick="setTheme('purple')">
+            🟣
+        </button>
+
+    </div>
+
+    <main class="container">
+
+        <header>
+
+            <h1>Doublethink Calculator</h1>
+
+            <p>Select your hand and calculate its score.</p>
+
+        </header>
+
+        <section class="calculator">
+
+            <h2>Hand Type</h2>
+
+            <div class="hand-selection">
+
+                <label for="handType">
+                    Select your hand
+                </label>
+
+                <select id="handType">
+
+                    <option value="" selected disabled>
+                        Choose a poker hand...
+                    </option>
+
+                    <option value="1">
+                        None
+                    </option>
+
+                    <option value="2">
+                        One Pair
+                    </option>
+
+                    <option value="3">
+                        Two Pair
+                    </option>
+
+                    <option value="4">
+                        Three of a Kind
+                    </option>
+
+                    <option value="5">
+                        Straight
+                    </option>
+
+                    <option value="6">
+                        Flush
+                    </option>
+
+                    <option value="7">
+                        Full House
+                    </option>
+
+                    <option value="8">
+                        Four of a Kind
+                    </option>
+
+                    <option value="9">
+                        Straight Flush (or Royal Flush)
+                    </option>
+
+                </select>
+
+            </div>
+
+            <h2>Your Cards</h2>
+
+            <div class="cards">
+
+                <input type="text" placeholder="Card 1" id="0" value="2" min="2" max="14">
+
+                <input type="text" placeholder="Card 2" id="1" value="2" min="2" max="14">
+
+                <input type="text" placeholder="Card 3" id="2" value="2" min="2" max="14">
+
+                <input type="text" placeholder="Card 4" id="3" value="2" min="2" max="14">
+
+                <input type="text" placeholder="Card 5" id="4" value="2" min="2" max="14">
+
+            </div>
+
+            <div class="result">
+
+                <p id="resultScore">Waiting for selection...</p>
+
+            </div>
+
+
+            <button class="calculate-btn" onclick="Evaluate()">
+                Evaluate
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/gh/SleepKnight8/SleepKnight8_Themes/themes.js"></script>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
